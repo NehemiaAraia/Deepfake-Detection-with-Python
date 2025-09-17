@@ -1,0 +1,8 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore generated frames/output
+out/
+
+# Ignore Mac OS metadata files
+.DS_Store
